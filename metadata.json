@@ -1,0 +1,6 @@
+{
+  "name": "CamInject Pro",
+  "description": "Root-powered video-to-camera virtual stream and hook suite for Android",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
